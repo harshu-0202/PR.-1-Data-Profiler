@@ -128,5 +128,6 @@ Automated Profiling Report containing:
 ## Author
 
 **Data Profiler Project**
+
 Harshil Prajapati
 
